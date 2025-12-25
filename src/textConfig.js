@@ -47,7 +47,7 @@ Merry christmas my babyy, with you my life is filled with smile. Its all year ro
     tracks: [
       { id: 1, title: "Every Breath you take", caption: "Like fairy lights for my heart" },
       { id: 2, title: "Snowman", caption: "Wrapped in your warmth this winter." },
-      { id: 3, title: "Kashish", caption: "The magnetic pull of your presence." }
+      { id: 3, title: "Those Eyes", caption: "The magnetic pull of your presence." }
     ]
   },
 
